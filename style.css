@@ -1,0 +1,15 @@
+*box-sizing{border-box: ;}
+div{width: 400px ;  padding: 24px; background-color: #0d192c; border-radius: 20px; color: #ffffff ; font-family: sans-serif; font-size: 22px; overflow: hidden;}
+p{color: #8bacd9;}
+img{width: 100%; height: auto; }
+.price{display: flex; justify-content: space-between; align-items: center; }
+.price p{color: #00fff8; }
+.price img{width: 20px;}
+.time{display: flex; justify-content: space-between; align-items: center;}
+.time img{width: 20px;}
+.meta{display: flex;}
+.creator{display: flex; align-items: center;}
+.creator img{border-radius: 50%; width: 30px; height: 30px; margin-right: 12px;}
+.creator p span{color: #fffff8;}
+hr{margin-top: 16px;}
+body{display: flex; justify-content: center; align-items: center; min-height: 100vh; background-color: #040816; }
